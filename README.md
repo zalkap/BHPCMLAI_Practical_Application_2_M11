@@ -29,3 +29,7 @@ Dealerships should prioritize newer, low-mileage vehicles in good condition with
 Ultimately, successful inventory management depends on balancing vehicle quality, purchase price, maintenance costs, and local market demand.
 
 **Buy the right vehicles at the right prices to maximize resale potential and profitability.**
+
+## Project Notebook
+
+For details about the analysis, findings, and methodology, see the [Project Jupyter Notebook](https://github.com/zalkap/BHPCMLAI_Practical_Application_2_M11/blob/main/prompt_II.ipynb).
